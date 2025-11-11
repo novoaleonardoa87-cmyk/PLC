@@ -1,0 +1,47 @@
+//
+// Element Input
+//
+
+%input {
+  @extend %control;
+}
+
+input[type=radio] {
+  margin: 0;
+  position: inherit;
+  width: 1rem;
+  margin-right: 1rem;
+}
+
+input {
+  @extend %input;
+
+  
+
+  &.e-search {
+    border: 2px solid #707070;
+    color: #707070;
+    border-radius: 2rem;
+    width: 80%;
+    margin: 1rem auto;
+    background-image: url('../img/icon-search.png');
+    background-repeat: no-repeat;
+    background-size: 2rem;
+    background-position-x: 97%;
+    background-position-y: 50%;
+    font-size: 1rem;
+    //display: block;
+    padding: 0.3rem 2rem;
+    font-weight: 200;
+    height: auto;
+    background-color: white;
+    @media screen and (min-width: 768px) {
+      font-size: 0.8rem;
+      width: 13rem;
+      margin: 0;
+      background-size: 1rem;
+      padding: 0.2rem 0.7rem;
+      margin-left: 2rem;
+    }
+  }
+}

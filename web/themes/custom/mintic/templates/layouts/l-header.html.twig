@@ -1,0 +1,318 @@
+<div class="header-main-lenguaje-css-home">
+    <div class="c-header">
+        {# top hader #}
+        <div class="container-fluid bg-top-header">
+            <div class="container">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-2 col-xl-2">
+                        <img class="md:mr-auto logo-gov-co-header" src="/sites/default/files/2023-11/govco.svg" />
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-1 col-xl-1">
+
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-9 col-xl-9 d-flex justify-content-end">
+                        <ul class="clearfix nav option-header-main">
+                            <li class="nav-item">
+                                <a href="/mapa-sitio" class="nav-link nav-link--mapa-sitio"
+                                    data-drupal-link-system-path="node/125">Mapa del sitio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/preguntas-mas-frecuentes" class="nav-link nav-link--preguntas-mas-frecuentes"
+                                    data-drupal-link-system-path="node/115">Preguntas frecuentes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/contacto" class="nav-link nav-link--contacto"
+                                    data-drupal-link-system-path="contacto">Contáctanos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://sigmi.mintic.gov.co"
+                                    class="nav-link nav-link-https--sigmiminticgovco">Ingresa a SIGMI</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/login" class="nav-link nav-link--login"
+                                    data-drupal-link-system-path="login">Ingresa</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!--
+                <div class="c-header__topmenu flex justify-between items-center py-2 md:justify-end">
+                    <a href="https://www.gov.co/" target="_blank" class="md:mr-auto">
+                        <img class="md:mr-auto logo-gov-co-header" src="/sites/default/files/2023-11/govco.svg" />
+                    </a>                    
+                
+                </div>
+                -->
+            </div>
+
+        </div>
+
+        <div class="container-fluid">
+            <div class="container">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 ">
+                        <a href="/">
+                            <h1 class="h1-main-site">
+                                <span class="text-x tlt-site-header-main">
+                                    <b>
+                                        Lenguaje Común de intercambio de información
+                                    </b>
+                                </span>
+                                <span class="txt-header-main-span">
+                                    Direccion de Gobierno Digital - Subdirección de Estándares y arquitectura de TI
+                                </span>
+                            </h1>
+                        </a>
+                        <p class="hidden md:block  text-primary-100 leading-4">
+                        </p>
+                    </div>
+                    <div class="col-12 col-sm-4 col-md-4 col-lg-4 col-xl-4 d-flex justify-content-start">
+                        <p class="hidden md:block text-lg text-primary-100 leading-4">
+                            <input type='text' class="e-search hidden md:block"
+                                placeholder="Buscar en Lenguaje Común" />
+                        </p>
+                    </div>
+                    <div class="col-12 col-sm-2 col-md-2 col-lg-2 col-xl-2">
+                        <img class="logo-mintic-header" src="/sites/default/files/2024-12/TIC.png" />
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="c-header__main hidden md:block bg-primary-350 header-main-lenguaje">
+        {{ drupal_menu('main') }}
+    </div>
+    <div class="c-header__mainmenu absolute top-0 left-0 bg-primary-100 text-whtie collapse navbar-collapse px-4 py-12 rounded-b-2xl"
+        id="navbarSupportedContent">
+        <img class="mx-auto" src="/themes/custom/mintic/front-src/img/logo-gov.png" />
+        <input type='text' class="e-search" placeholder="Buscar en Lenguaje Común" />
+        {{ drupal_menu('main') }}
+    </div>
+    <div class="container-fluid bg-botom-header">
+    </div>
+
+    <!--
+        <input type='text' class="e-search md:hidden mx-auto block" placeholder="Buscar en Lenguaje Común"/>
+    -->
+</div>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,700&display=swap');
+
+    .h1-main-site {
+        line-height: 1;
+    }
+
+    .option-header-main {
+        justify-content: flex-end;
+        font-size: 0.9rem;
+    }
+
+    .txt-header-main-span {
+        color: #0943B5 !important;
+        font-size: 1.2rem;
+        font-family: 'Nunito Sans', sans-serif !important;
+    }
+
+    .option-header-main a.nav-link::after {
+        content: "";
+        height: 0.5rem;
+        background: #fff;
+        width: 1px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+        transform: translateY(-50%);
+    }
+
+    .option-header-main li.nav-item {
+        width: auto !important;
+    }
+
+    a.nav-link.nav-link--mapa-sitio {
+        color: #ffffff !important;
+    }
+
+    a.nav-link.nav-link--contacto {
+        color: #ffffff !important;
+    }
+
+    a.nav-link.nav-link-https--sigmiminticgovco {
+        color: #ffffff !important;
+    }
+
+    a.nav-link.nav-link--login {
+        color: #ffffff !important;
+    }
+
+    a.nav-link.nav-link--preguntas-mas-frecuentes {
+        color: #ffffff !important;
+    }
+
+    .node--type-forum #block-mintic-content .btn,
+    .path-forum #block-mintic-content .btn {
+        background-color: #0943B5 !important;
+    }
+
+    .node--type-forum #block-mintic-content table thead *,
+    .path-forum #block-mintic-content table thead * {
+        background-color: #0943B5 !important;
+    }
+
+    #block-mintic-content .nav-link a {
+        color: #fff !important;
+    }
+
+    .c-tabs__nav a:after {
+        background-color: #0943B5 !important;
+    }
+
+    .c-tabs__nav a.active {
+        background-color: #0943B5 !important;
+    }
+
+    .govcobasefooter_contentinfoheadname_titulo {
+        font-family: 'Nunito Sans', sans-serif;
+    }
+
+    .govcobasefooter_contentinfosede_texto {
+        font-family: 'Nunito Sans', sans-serif;
+    }
+
+    .govcobasefooter_content_bottombar {
+        background-color: #0943B5 !important;
+    }
+
+    .govcobasefooter_contentinfo_directorio a {
+        color: #0943B5 !important;
+    }
+
+    .govcobasefooter_contentinfopolicies_link {
+        color: #0943B5 !important;
+    }
+
+    .govcobasefooter_contentinfo_network-link {
+        color: #0943B5 !important;
+    }
+
+    .govcobasefooter_contentinfo_contact-line a {
+        color: #0943B5 !important;
+    }
+
+    .bg-primary-200 {
+        background-color: #0943B5 !important;
+    }
+
+    .bg-primary-100 {
+        background-color: #0943B5 !important;
+    }
+
+    .text-primary-100 {
+        color: #0943B5 !important;
+    }
+
+    .home-conoce-marco {
+        background-color: #0943B5 !important;
+    }
+
+    .home-conoce-marco .content a {
+        color: #fff !important;
+    }
+
+    .header-main-lenguaje-css-home input.e-search {
+        border: 2px solid #4C4C4C;
+    }
+
+    .header-main-lenguaje-css-home input.e-search::placeholder {
+        color: #4C4C4C;
+    }
+
+    .tlt-site-header-main {
+        color: #0943B5 !important;
+        font-family: 'Nunito Sans', sans-serif !important;
+        font-size: 1.2rem;
+    }
+
+    .text-secondary-100 {
+        color: #0943B5 !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+        color: #0943B5 !important;
+        font-family: 'Nunito Sans', sans-serif;
+    }
+
+    p,
+    a,
+    span,
+    ul,
+    li {
+        font-family: Verdana !important;
+        color: #4C4C4C !important;
+    }
+
+    /*Headernew*/
+    .header-main-lenguaje-css-home .bg-top-header {
+        background-color: #0943B5;
+    }
+
+    .header-main-lenguaje-css-home .bg-botom-header {
+        background-color: #E3A049;
+        height: 4px;
+    }
+
+    .header-main-lenguaje-css-home .logo-gov-co-header {
+        width: 120px !important;
+        margin: 10px 0 10px 26px;
+    }
+
+    .header-main-lenguaje-css-home .logo-colombia-header {
+        width: 137px;
+        margin: 24px 0 24px 26px;
+    }
+
+    .header-main-lenguaje-css-home .logo-mintic-header {
+        width: 30px;
+        margin: 24px 28px 24px 0px;
+    }
+
+    .header-main-lenguaje-css-home .c-header__main .nav {
+        justify-content: center;
+    }
+
+    .header-main-lenguaje-css-home li.nav-item {
+        width: 15%;
+        text-align: center;
+        padding: 0;
+        margin: 0 !important;
+    }
+
+    .header-main-lenguaje-css-home .nav-link {
+        color: #4C4C4C !important;
+    }
+
+    .header-main-lenguaje-css-home ul.clearfix.nav.navbar-nav {
+        background-color: #F4F4F4;
+    }
+
+    .header-main-lenguaje-css-home .c-header__main .nav li a.is-active {
+        background-color: #0943B5;
+        color: #fff !important;
+        padding: 0.5rem 1.5rem;
+        border-radius: 0 !important;
+    }
+
+    .header-main-lenguaje-css-home input.e-search {
+        font-size: .8rem;
+        width: 100%;
+        background-size: 1rem;
+        padding: 0.5rem 1rem;
+        margin: 0 0 0 2rem;
+    }
+</style>

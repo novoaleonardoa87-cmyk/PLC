@@ -1,0 +1,53 @@
+//
+// Pages Home
+//
+
+.path-buscador {
+  #block-mintic-content{
+    width: 90%;
+    margin: 2rem auto 0;
+
+    .row{
+      margin: 0;
+    }
+    .view-header h1{
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--color-primary-100);
+      margin-bottom: 2rem;
+    }
+
+    .views-row{
+      margin-bottom: 2rem;
+
+      .views-field-title {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: var(--color-primary-200);
+        margin-bottom: 0.5rem;
+      }
+
+      .views-field-body{
+        margin-bottom: 1rem;
+        
+      }
+
+      a{
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: var(--color-secondary-100);
+        margin-top: 1rem;
+        text-decoration: underline;
+      }
+    }
+
+    .view-empty{
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--color-primary-100);
+      margin: 5rem 0;
+    }
+
+  }
+  
+}

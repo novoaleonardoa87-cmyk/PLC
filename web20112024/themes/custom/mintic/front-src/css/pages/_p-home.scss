@@ -1,0 +1,226 @@
+//
+// Pages Home
+//
+
+.p-home {
+  // Here properties
+}
+
+a {
+  &:hover {
+    text-decoration: none;
+  }
+
+  &.bg-primary-200 {
+    &:hover {
+      transition: all 0.3s ease;
+      opacity: 0.8;
+    }   
+  }
+}
+
+/*NOT SHOW INGRESAR Y REGISTRAR AL ESTAR LOGUEADO*/
+.user-logged-in {
+  .c-header__topmenu {
+    .menu_top_top {
+      > ul:nth-of-type(1) {
+        li:nth-of-type(4) {
+          a {
+            display: none;
+          }
+        }
+        li:nth-of-type(5) {
+          a {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+.c-header {
+  a {
+    &:hover {
+      text-decoration: none;
+      color: white;
+    }
+  }
+}
+.site-map-menus {
+  display: flex;
+  align-items: stretch;
+  flex-flow: row wrap;
+}
+.site-map-menus .site-map-box-menu {
+  flex: 6;
+  padding: 0 0em 0 0 !important;
+  margin: 0 2em 0 0 !important;
+}
+#site-map h2.title {
+  background: #36c;
+  color: white;
+  padding: 12px 0 12px 25px !important;
+  border: 0 !important;
+  border-radius: 13px;
+  font-size: 1.5em !important;
+  text-align: left !important;
+}
+
+
+#site-map {
+  .site-map-menus {
+    display: flex;
+    align-items: stretch;
+    flex-flow: row wrap;
+  }
+  .site-map-menus {
+    display: flex;
+    align-items: stretch;
+    flex-flow: row wrap;
+
+    .site-map-box-menu {
+      flex: 6;
+      padding: 0 0em 0 0 !important;
+      margin: 0 2em 0 0 !important;
+
+      h2.title {
+        background: #36c;
+        color: white;
+        padding: 12px 0 12px 25px !important;
+        border: 0 !important;
+        border-radius: 13px;
+        font-size: 1.5em !important;
+        text-align: left !important;
+      }
+
+      ul {
+        padding-left: 5em;
+
+
+      }
+    }
+    .site-map-box-menu:nth-child(1) ul.site-map-menu li:before {
+      height: 375px;
+    }
+    ul.site-map-menu li:nth-child(1):before {
+      content: "";
+      width: 1px;
+      height: 158px;
+      background: #36c;
+      display: inherit;
+      position: absolute;
+      margin-left: -24px;
+      margin-top: -11px;
+    }
+  }
+}
+
+.site-map-box:nth-child(1) ul li a {
+  max-width: 306px;
+}
+.site-map-box ul li a {
+  font-size: 14px !important;
+  border: 2px solid #a9a9a9;
+  padding: 9px 14px 10px 15px;
+  margin: 6px 0px;
+  display: block;
+  color: #a9a9a9;
+  border-radius: 15px;
+  transition: .2s .2s all;
+  z-index: 9;
+}
+
+.site-map-box ul li a:after {
+  position: absolute;
+  width: 25px;
+  height: 1px;
+  background: #36c;
+  content: '';
+  display: block;
+  z-index: 1;
+  margin-top: -11px;
+  margin-left: -41px;
+}
+
+.site-map-box-menu-main-menu .site-map-menu > li {
+  padding-bottom: 8px;
+}
+
+#site-map .site-map-box ul li a {
+  font-size: 14px !important;
+  border: 2px solid #a9a9a9;
+  padding: 9px 14px 10px 15px;
+  margin: 6px 0px;
+  display: block;
+  color: #a9a9a9;
+  border-radius: 15px;
+  transition: .2s .2s all;
+  z-index: 9;
+}
+.site-map-menus>div:nth-child(2) ul li:nth-child(3) ul.site-map-menu li a,.site-map-menus>div:nth-child(2) ul li:nth-child(4) ul.site-map-menu li a {
+  max-width: 100% !important;
+}
+
+.site-map-menus .site-map-box-menu-main-menu .site-map-menu > li a:after,   .site-map-menus .site-map-box-menu-main-menu .site-map-menu > li .breadcrumb li.active:after,   .breadcrumb .site-map-menus .site-map-box-menu-main-menu .site-map-menu > li li.active:after {
+  content: "";
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #2BC2F4;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+ul li:nth-child(3) ul.site-map-menu li a:after, ul li:nth-child(4) ul.site-map-menu li a:after {
+  content: '';
+  display: block;
+  width: 41px !important;
+  margin-left: -56px !important;
+}
+
+.site-map-menus .site-map-box-menu {
+  flex: 6;
+  padding: 0 0em 0 0 !important;
+  margin: 0 2em 0 0 !important;
+}
+#site-map h2.title {
+  background: #36c;
+  color: white;
+  padding: 12px 0 12px 25px !important;
+  border: 0 !important;
+  border-radius: 13px;
+  font-size: 1.5em !important;
+  text-align: left !important;
+}
+#site-map h2.title span {
+  position: absolute;
+  margin-top: 3px;
+  margin-left: -2px;
+}
+
+
+.home-conoce-marco {
+  background-color: #36c;
+  border-bottom-right-radius: 50px;
+  border-top-right-radius: 50px;
+  border: solid 1px white;
+  padding: 25px;
+  position: fixed;
+  visibility:hidden;
+  width: 200px;
+  z-index: 100;
+
+  @include media-breakpoint-up(lg) {
+    display: block;
+    visibility: visible;
+  }
+
+  a {
+    color: #FFF;
+    font-weight: 200;
+
+    &.bold {
+      font-weight: 400;
+    }
+  }
+}

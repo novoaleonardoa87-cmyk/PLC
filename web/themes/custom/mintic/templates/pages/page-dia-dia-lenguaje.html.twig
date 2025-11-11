@@ -1,0 +1,28 @@
+{{ drupal_breadcrumb() }}
+<div class="mx-4 md:mx-16">
+    <h1 class="text-2xl md:text-xl text-primary-200 font-semibold border-l-4 border-secondary-100 pl-2 md:my-5 leading-none md:ml-14 mx-auto w-10/12 md:w-auto mt-5 mb-0">Día a día del lenguaje</h1>
+    <p class="font-bold mb-16 mt-6">
+        Durante el periodo comprendido entre el año de agosto de 2008 a corte de febrero del 2020 se notificaron 988 entidades en los diferentes niveles en el uso de Lenguaje Común de Intercambio de Información, de las cuales  674 entidades son del orden territorial y 314 entidades de orden nacional.
+    </p>
+
+    <div class="md:flex md:justify-center md:items-start">
+        <div class="md:mx-10">
+            <h2 class="text-lg text-secondary-100 font-semibold mb-5 border-l-4 border-secondary-100 pl-2 leading-none">Entidad vs Nivel</h2>
+            <div id="entidad_nivel"></div>
+        </div>
+        <div class="md:mx-10 mt-5 md:mt-0">
+            <h2 class="text-lg text-secondary-100 font-semibold mb-5 border-l-4 border-secondary-100 pl-2 leading-none">Orden vs nivel</h2>
+            <div id="orden_nivel"></div>
+        </div>
+    </div>
+
+    <div class="mt-6">
+        <h2 class="text-lg text-secondary-100 font-semibold mb-5 border-l-4 border-secondary-100 pl-2 leading-none">Servicios de intercambio de Información</h2>
+        <p class="font-bold mb-16 mt-6">
+            Puedes consultar las solicitudes de servicio registradas, filtrando por Entidad, Nivel y/u Orden, presionando el botón "Consultar", además puedes ordenar los resultados, dando clic en el enlace del nombre de la columna. 
+        </p>
+        <div class="c-table">
+            {{ drupal_view('servicios_de_intercambio_de_informacion', 'block_1') }}
+        </div>
+    </div>
+</div>

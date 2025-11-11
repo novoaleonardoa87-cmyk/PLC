@@ -1,0 +1,15 @@
+/*!
+	By André Rinas, www.andrerinas.de
+	Documentation, www.simplelightbox.de
+	Available for use under the MIT License
+	Version 2.10.1
+*/
+
+/*!
+ * @project        front_framework
+ * @name           main.bundle.js
+ * @author         Serempre
+ * @build          Fri, Dec 16, 2022 11:51 AM ET
+ * @copyright      Copyright (c) 2022 Serempre
+ *
+ */

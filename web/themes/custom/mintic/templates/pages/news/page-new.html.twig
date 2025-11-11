@@ -1,0 +1,27 @@
+{{ drupal_breadcrumb() }}
+<div class="mx-8 md:mt-12">
+    <h6 class="text-xs font-semibold text-primary-100 border-b-4 border-secondary-100 mb-8 w-max md:border-b-0 md:text-xl md:border-l-4 md:pl-2 md:ml-16">Noticias</h6>
+    <div class="mx-8 md:hidden">
+        <h1 class="text-xl font-semibold text-primary-100">{{node.title.value}}</h1>
+        <img class="rounded-xl mt-4 mb-8" src="{{node.field_image|file_url}}"/>
+    </div>
+    
+    <h1 class="text-xl font-semibold text-primary-100 hidden md:block mb-4">{{node.title.value}}</h1>
+    <div class="md:flex md:justify-between md:items-start">
+        <div>{{node.body.value|raw}}</div>
+        <img class="rounded-xl mt-4 mb-8 hidden md:block ml-8 img-news-detail" src="{{node.field_image|file_url}}"/>
+    </div>
+
+    <div class="c-news mt-16">
+        <div class="c-news__category max-w-screen-xl mx-auto">
+            {% for new in recomended %}
+                <div class="c-news__item">
+                    <a class="no-underline relative h-72 w-full flex justify-center items-center " href="{{ new.link }}">
+                        <img class="w-full h-full absolute left-0 top-0 rounded-2xl max-w-screen-xl object-cover news_detail_category" src="{{ new.image }}" />
+                        <p class="text-white text-center z-20 text-xl no-underline">{{new.title}}</p>
+                    </a>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>

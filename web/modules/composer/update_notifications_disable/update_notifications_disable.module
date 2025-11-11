@@ -1,0 +1,25 @@
+<?php
+
+/**
+ * @file
+ * Disables updates from all modules
+ */
+
+/**
+ * Implements hook_update_projects_alter().
+ */
+function update_notifications_disable_update_projects_alter(&$projects) {
+  \Drupal::keyValueExpirable('update_available_releases')->deleteAll();
+  \Drupal::keyValueExpirable('update_available_releases')->setMultiple([]);
+  $projects = [];
+}
+
+/**
+ * Implements hook_cron().
+ *
+ * Make sure that when cron runs, available data is not fetched.
+ */
+function update_notifications_disable_cron() {
+  \Drupal::keyValueExpirable('update_available_releases')->deleteAll();
+  \Drupal::keyValueExpirable('update_available_releases')->setMultiple([]);
+}

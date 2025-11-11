@@ -1,0 +1,17 @@
+.c-accesibility{
+    z-index: 99999999;
+    background-color: #004884;
+    #google_translate_element{
+        position: absolute;
+        z-index: 100010;
+        right: 2rem;
+        top: 0.6rem;
+        display: none;
+        .goog-te-gadget-icon{
+            display: none;
+        }
+        .goog-te-menu-value{
+            display: flex;
+        }
+    }
+}

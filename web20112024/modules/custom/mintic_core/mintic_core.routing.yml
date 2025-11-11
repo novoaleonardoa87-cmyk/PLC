@@ -1,0 +1,183 @@
+mintic_core.home:
+  path: /home
+  defaults:
+    _title: Portal de lenguaje común
+    _controller: Drupal\mintic_core\Controller\PagesController::home
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.events:
+  path: /eventos
+  defaults:
+    _title: Eventos
+    _controller: Drupal\mintic_core\Controller\PagesController::pageEvents
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.events.event:
+  path: /eventos/{alias}
+  defaults:
+    _title: Eventos
+    _controller: Drupal\mintic_core\Controller\PagesController::pageEvent
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.news:
+  path: /noticias
+  defaults:
+    _title: Noticias
+    _controller: Drupal\mintic_core\Controller\PagesController::pageNews
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.news.new:
+  path: /noticias/{alias}
+  defaults:
+    _title: Noticia
+    _controller: Drupal\mintic_core\Controller\PagesController::pageNew
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.galleries:
+  path: /galerias
+  defaults:
+    _title: Galería
+    _controller: Drupal\mintic_core\Controller\PagesController::pageGalleries
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.gallery:
+  path: /galerias/{alias}
+  defaults:
+    _title: Galería
+    _controller: Drupal\mintic_core\Controller\PagesController::pageGallery
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.questions:
+  path: /preguntas-frecuentes
+  defaults:
+    _title: Preguntas frecuentes
+    _controller: Drupal\mintic_core\Controller\PagesController::pageQuestions
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.register:
+  path: /registro
+  defaults:
+    _title: Registro
+    _controller: Drupal\mintic_core\Controller\PagesController::pageRegister
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.login:
+  path: /login
+  defaults:
+    _title: Iniciar sesión
+    _controller: Drupal\mintic_core\Controller\PagesController::pageLogin
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.contact:
+  path: /contacto
+  defaults:
+    _title: Contácto
+    _controller: Drupal\mintic_core\Controller\PagesController::pageContact
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.te_orientamos:
+  path: /te-orientamos/aprende-del-lenguaje
+  defaults:
+    _title: Aprende del lenguaje
+    _controller: Drupal\mintic_core\Controller\PagesController::pageAprende
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.quienes_somos:
+  path: /te-orientamos/quienes-somos
+  defaults:
+    _title: Aprende del lenguaje
+    _controller: Drupal\mintic_core\Controller\PagesController::pageQuienes
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.objetivos_beneficios:
+  path: /te-orientamos/objetivos-y-beneficios
+  defaults:
+    _title: Objetivos y beneficios
+    _controller: Drupal\mintic_core\Controller\PagesController::pageObjetivos
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.documentos_manuales:
+  path: /te-orientamos/documentos-manuales
+  defaults:
+    _title: Documentos manuales
+    _controller: Drupal\mintic_core\Controller\PagesController::pageDocumentos
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.marco_interoperabilidad:
+  path: /marco-de-interoperabilidad
+  defaults:
+    _title: Marco de interoperabilidad
+    _controller: Drupal\mintic_core\Controller\PagesController::pageMarco
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.directorio_servicios:
+  path: /utiliza-el-lenguaje/directorio-de-servicios-de-intercambio-de-informacion
+  defaults:
+    _title: Directorio de servicios de intercambio de información
+    _controller: Drupal\mintic_core\Controller\PagesController::pageDirectorio
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.diccionario_elementos:
+  path: /utiliza-el-lenguaje/diccionario-de-elementos-de-datos
+  defaults:
+    _title: Diccionario de elementos de datos
+    _controller: Drupal\mintic_core\Controller\PagesController::pageDiccionario
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.estandares_internacionales:
+  path: /utiliza-el-lenguaje/estandares-internacionales
+  defaults:
+    _title: Estándares Internacionales
+    _controller: Drupal\mintic_core\Controller\PagesController::pageEstandares
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.descarga_esquemas:
+  path: /utiliza-el-lenguaje/descarga-esquemas
+  defaults:
+    _title: Descarga esquemas
+    _controller: Drupal\mintic_core\Controller\PagesController::pageDescarga
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.solicitud_servicio:
+  path: /utiliza-el-lenguaje/solicitud-servicio
+  defaults:
+    _title: Descarga esquemas
+    _controller: Drupal\mintic_core\Controller\PagesController::pageSolicitud
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.dia_lenguaje:
+  path: /dia-dia-lenguaje
+  defaults:
+    _title: Día a día del lenguaje
+    _controller: Drupal\mintic_core\Controller\PagesController::pageDia
+  requirements:
+    _access: 'TRUE'
+
+mintic_core.forum:
+  path: /forum
+  defaults:
+    _title: Foros
+    _controller: Drupal\mintic_core\Controller\PagesController::pageForo
+  requirements:
+    _access: 'TRUE'

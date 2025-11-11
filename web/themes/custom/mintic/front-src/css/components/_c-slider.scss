@@ -1,0 +1,72 @@
+.c-slider{
+    position: relative;
+
+    .slick-arrow {
+        position: absolute;
+        top: 40%;
+        transform: translateY(-50%);
+        width: 2rem;
+        height: 2rem;
+        background-image: url('../img/icon-arrow-left-blue.png');
+        background-size: cover;
+        background-position: center;
+        border-radius: 100%;
+        font-size: 0;
+        z-index: 99;
+        @media screen and (min-width: 768px) {
+            width: 2.4rem;
+            height: 2.4rem;
+        }
+        &.slick-prev{
+            background-image: url('../img/icon-arrow-left-blue-slider.svg');
+            left: 5%;
+        }
+        &.slick-next{
+            background-image: url('../img/icon-arrow-rigth-blue-slider.svg');
+            right: 5%;
+        }
+    }
+
+    .slick-dots{
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        bottom: 2.8rem;
+        width: 100%;
+        @media screen and (min-width: 768px) {
+            bottom: 3.5rem;
+        }
+        li{
+            margin: 0 0.5rem;
+            display: none;
+            @media screen and (min-width: 768px) {
+                display: block;
+            }
+            
+            button{
+                width: 0.7rem;
+                height: 0.7rem;
+                border-radius: 100%;
+                background: #a7c0d3;
+                font-size: 0;
+                @media screen and (min-width: 768px) {
+                    background: transparent;
+                    border: solid 1px white;
+                    width: 1rem;
+                    height: 1rem;
+                }
+            }
+            &.slick-active{
+                button{
+                    width: 1rem;
+                    height: 1rem;
+                    @media screen and (min-width: 768px) {
+                        background: white;
+                    }
+                }
+            }
+        }
+    }
+    
+
+}

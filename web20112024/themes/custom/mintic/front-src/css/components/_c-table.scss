@@ -1,0 +1,22 @@
+.c-table{
+    table {
+        thead tr, thead th{
+            background-color: var(--color-primary-100);
+        }
+    }
+    .pagination{
+        justify-content: center;
+        margin-top: 2rem;
+    }
+
+    .form-submit{
+        background-color: var(--color-secondary-100);
+        border: none;
+        margin-left:0;
+        margin-top: 2rem;
+        @media screen and (min-width: 768px) {
+            margin-left: 2rem;
+            margin-top: 0;
+        }
+    }
+}

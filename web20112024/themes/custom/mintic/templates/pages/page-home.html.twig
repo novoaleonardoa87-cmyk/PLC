@@ -1,0 +1,118 @@
+<div class="px-8">
+    <div class="c-slider">
+        {% for item in slider %}
+            <div class="c-slider__item">
+                <a href="{{ item.link }}">
+                    <img class="h-40 w-full object-cover md:h-auto md:max-h-96" src="{{ item.image }}" />
+                    <p class="bg-primary-100 text-white text-xl text-center py-1 mt-8 rounded-lg md:mt-0">{{item.title}}</p>
+                </a>
+            </div>
+        {% endfor %}
+    </div>
+
+
+    <div class="c-news md:px-8">
+        <h2 class="text-primary-100 text-center text-3xl font-bold my-4 md:py-6">Noticias</h2>
+        <div class="c-news__wrapper">
+            {% for item in news %}
+                <div class="c-news__category ">
+                    {% for new in item %}
+                        <div class="c-news__item">
+                            <a class="no-underline relative h-72 w-full flex justify-center items-center md:h-full" href="{{ new.link }}">
+                                <img class="w-full h-full absolute left-0 top-0 rounded-2xl" src="{{ new.image }}" />
+                                <p class="text-white font-bold text-center z-20 text-xl no-underline">{{new.title}}</p>
+                            </a>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="md:px-8 text-center md:px-8 text-center justify-center flex mt-4">
+        <a class=" bg-primary-200 uppercase text-white px-6 py-1 text-lg font-normal rounded-2xl w-48" href="/noticias">Ver más</a>
+    </div>
+
+    <div class="c-calendar mt-12 py-8 border-t-8 border-b-8 border-secondary-100 mb-5 md:px-28 md:py-4">
+        <div class="bg-primary-300 rounded-2xl p-6 text-primary-100 font-bold relative pb-2 md:flex md:justify-between md:py-10 md:items-center md:pl-8 md:pr-12">
+            <div class="hidden md:flex md:items-center">
+                <img class="w-16 mr-4" src="/themes/custom/mintic/front-src/img/icon-calendar.png" />
+                <p class="text-2xl font-semibold">Calendario <br>de eventos</p>
+            </div>
+            <h2 class="text-primary-100 text-center text-2xl font-bold mb-3 md:hidden">Calendario de eventos</h2>
+            <div class="c-calendar__items mx-10 md:w-1/2 md:relative">
+                {% for item in events %}
+                    <div>
+                        <div class="c-calendar__item flex justify-between items-center md:justify-start">
+                            <div class="flex items-center mr-2">
+                                <p class="text-4xl mr-2 font-bold md:text-5xl">{{item.date|date("d")}}</p>
+                                <div class="font-normal text-center md:font-semibold">
+                                    <p class="border-b-2 border-primary-100 uppercase text-xs md:text-lg">{{item.date|date("M")}}</p>
+                                    <p class="text-xs md:text-lg">{{item.date|date("Y")}}</p>
+                                </div>
+                            </div>
+                            <p class="truncate font-normal md:ml-4">{{item.title}}</p>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+            <a class="bg-primary-200 uppercase text-white px-3 py-0 text-lg right-2 bottom-2 font-normal rounded-2xl ml-auto block w-max -mr-2 md:absolute md:right-24 md:bottom-2 md:px-8 md:py-1" href="/eventos">Más eventos</a>
+        </div>
+    </div>
+
+    <div class="c-gallery md:px-8 md:pt-6 md:relative">
+        <h2 class="text-primary-100 text-center text-2xl font-bold mb-2 md:hidden">Galería de eventos</h2>
+ 
+        <div class="c-gallery__items">
+            {% for key, item in galleries %}
+                {% if key == 0 %}
+                    <div class="c-gallery__main flex items-center">
+                        <div class="c-gallery__slider w-3/5 md:w-full md:h-full">
+                            {% for image in item.images %}
+                                <img class="rounded-xl" src="{{ image }}" />
+                            {% endfor %}
+                        </div>
+                        <img class="c-gallery__main--icon hidden md:block" src="/themes/custom/mintic/front-src/img/icon-gallery.svg" />
+                        <div class="ml-4 md:hidden">
+                            <p class="font-bold mb-4">{{item.title}}</p>
+                            <a class="bg-primary-200 uppercase text-white px-3 py-2 text-lg font-normal rounded-2xl" href="{{ item.link }}">Ver más</a>
+                        </div>
+                    </div>
+                    <div class="c-gallery__item hidden md:block">
+                        <h2 class="text-primary-100 text-2xl font-bold mb-16 ml-auto text-right">Galería de eventos</h2>
+                        <p class="text-xl font-bold mb-4">{{item.title}}</p>
+                    </div>
+                {% else %}
+                    <div class="c-gallery__item md:flex md:items-center">
+                        <img class="rounded-xl w-32 h-32 mr-6 object-cover" src="{{ item.image }}" />
+                        <p class="text-xl font-bold">{{item.title}}</p>
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+        <a class="hidden md:block bg-primary-200 uppercase text-white px-6 py-1 text-lg font-normal rounded-2xl absolute right-0 bottom-0" href="/galerias">Ver más</a>
+
+    </div>
+
+    <div class="c-links mt-12 md:mx-32">
+        <h2 class="text-primary-100 text-center text-2xl font-bold mb-10">Enlaces de interés</h2>
+        <div class="grid grid-cols-2 gap-4 text-primary-100 uppercase text-xs text-center md:flex md:justify-between md:items-center">
+            <a class="text-xs" href="https://datos.gov.co/" target="_blank">
+                <img class="mx-auto w-full" src="/themes/custom/mintic/front-src/img/icon-data.svg" />
+                <p class="font-semibold">Datos abiertos</p>
+            </a>
+            <a href="http://www.mintic.gov.co/arquitecturati/630/w3-channel.html" target="_blank">
+                <img class="mx-auto w-full" src="/themes/custom/mintic/front-src/img/icon-pc.svg" />
+                <p class="font-semibold">ARQUITECTURA TI<br> COLOMBIA</p>
+            </a>
+            <a href="http://www.mintic.gov.co/arquitecturati/630/w3-propertyvalue-8114.html" target="_blank">
+                <img class="mx-auto w-full" src="/themes/custom/mintic/front-src/img/icon-data.svg" />
+                <p class="font-semibold">ADOPTA EL MARCO <br> DE REFERENCIA</p>
+            </a>
+            <a href="http://www.mintic.gov.co/arquitecturati/630/w3-propertyvalue-8117.html" target="_blank">
+                <img class="mx-auto w-full" src="/themes/custom/mintic/front-src/img/icon-pc.svg" />
+                <p class="font-semibold">INTEROPERABILIDAD</p>
+            </a>
+        </div>
+    </div>
+
+</div>

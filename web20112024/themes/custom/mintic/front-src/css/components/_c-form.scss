@@ -1,0 +1,107 @@
+.c-form{
+    .layout-region{
+        margin-left: 25%;
+        display: block;
+        flex: initial;
+    }
+    button {
+        max-width: 100%;
+        white-space: pre-wrap;
+    }
+    .tabledrag-toggle-weight-wrapper, .field-multiple-drag, .paragraph-type-title, .js-filter-wrapper, .password-suggestions{
+        display: none !important;
+    }
+    .draggable, table tr th{
+        background: white !important;
+        color: black;
+    } 
+    .password-strength__title, .password-confirm-message{
+        font-size: 0.6rem;
+    }
+    table{
+        *{
+            padding: 0;
+        }
+        
+        .button--small {
+            background: var(--color-secondary-100);
+            padding: 0.4rem 1rem;
+            border: none;
+        }
+    }
+    .js-form-wrapper, .js-form-type-password-confirm, #contact_data{
+        @media screen and (min-width: 768px) {
+            display: grid;
+            grid-template-columns: 50% 50%;
+            grid-column-gap: 2rem;
+        }
+    }
+
+    button.field-add-more-submit {
+        background: var(--color-primary-200) !important;
+        padding: 0.4rem 1rem;
+        border: none;
+        margin: auto;
+        display: block;
+    }
+
+    h4{
+        color: var(--color-primary-100);
+        font-size: 1.5rem;
+        font-weight: 600;
+        border-left: solid 4px var(--color-secondary-100);
+        padding-left: 8px;
+        margin-bottom: 1rem;
+        margin-top: 1.5rem;
+        &::after{
+            display: none;
+        }
+    }
+
+    .field--name-field-documentos {
+        summary,label{
+            display: none;
+        }
+    }
+
+    .form-actions .form-submit, .form-submit{
+        margin: auto;
+        display: block;
+        background: var(--color-primary-100);
+    }
+    .layout-region-node-footer{
+        width: 100%;
+        flex-basis: auto;
+    }
+    &.login{
+        .form-actions{
+            display: block;
+            button{
+                background: var(--color-secondary-100) !important;
+                border: none;
+                font-weight: bold;
+                padding: 0.5rem 2.5rem;
+                margin-top: 2rem;
+            }
+        }
+    }
+    .contact-form {
+        button{ 
+            background: var(--color-secondary-100) !important;
+            border: none;
+            font-weight: bold;
+            padding: 0.5rem 2.5rem;
+            margin-top: 2rem;
+        }
+    }
+
+    .node-solicitud-servicio-form.node-form {
+        .js-form-wrapper {
+            display: grid;
+            grid-template-columns: 100%;
+            grid-column-gap: 2rem;
+        }
+    }
+}
+
+

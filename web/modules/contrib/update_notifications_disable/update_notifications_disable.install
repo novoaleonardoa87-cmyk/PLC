@@ -1,0 +1,11 @@
+<?php
+
+/**
+ * Implements hook_install().
+ *
+ * Ensure that the Available releases array is empty so it never checks them.
+ */
+function update_notifications_disable_install($is_syncing) {
+  \Drupal::keyValueExpirable('update_available_releases')->deleteAll();
+  \Drupal::keyValueExpirable('update_available_releases')->setMultiple([]);
+}

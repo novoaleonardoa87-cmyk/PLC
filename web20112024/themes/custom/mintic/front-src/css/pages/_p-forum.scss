@@ -1,0 +1,84 @@
+//
+// Pages Home
+//
+
+.path-forum, .node--type-forum {
+
+  #block-mintic-content{
+    width: 90%;
+    margin: 2rem auto 0;
+    .nav-link{
+      padding: 0;
+      margin-top: 5rem;
+    }
+    .btn{
+      background: var(--color-secondary-100);
+      padding: 0.5rem 2rem;
+      font-size: 1rem;
+      border: none;
+
+    }
+
+    table{
+      thead *{
+        background: var(--color-primary-100);
+      }
+    }
+  }
+
+  .field--name-taxonomy-forums,
+  #edit-comment-body-0-format{
+    display: none;
+  }
+  .form-actions{
+    button:nth-child(2){
+      display: none;
+    }
+  }
+
+  .title.comment-form__title{
+    color: var(--color-primary-100);
+    font-weight: bold;
+    font-size: 2rem;
+    margin-top: 2rem;
+  }
+  .comment-comment-forum-form{
+    @media screen and (min-width: 768px) {
+      width: 50%;
+    }
+  }
+
+  .comment.js-comment.by-node-author {
+    margin: 1rem 0;
+    width: 100%;
+
+    .comment__meta{
+      margin-bottom: 0.5rem;
+    }
+
+    .comment__author{
+      font-weight: 700;
+      text-transform: capitalize;
+      color: var(--color-primary-100);
+    }
+
+    .comment-forbidden, .comment__permalink{
+      display: none;
+    }
+
+    
+  }
+
+  .comment .links{
+    display: flex !important;
+    a{
+      background: var(--color-secondary-100);
+      padding: 0.5rem 2rem;
+      font-size: 1rem;
+      border: none;
+      margin-right: 1rem;
+      color: white;
+      text-decoration: none;
+    }
+  }
+}

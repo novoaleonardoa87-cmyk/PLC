@@ -1,0 +1,40 @@
+//
+// Variables
+//
+
+// Paths
+$asset-base-path: '..';
+
+:root {
+  // fontFamily
+  --font-family-primary: Montserrat;
+  --font-family-secondary: Rubik;
+  --font-material-icons: Material Icons;
+  --font-family-nunito: Nunito;
+
+  // colors
+
+  --color-primary-100: #36c;
+  --color-primary-200: #1663b0;
+  --color-primary-250: #0943B5;
+  --color-primary-300: #e6effd;
+  --color-primary-400: #f6f8f9;
+  --color-primary-600: #e7effd;
+  --color-secondary-100: #36c;
+  --color-white: #ffff;
+  --color-gray: #707070;
+  --color-black: #000;
+
+  .contrast{
+    --color-primary-100: #ffff;
+    --color-primary-200: #ffff;
+    --color-primary-300: #000;
+    --color-primary-400: #000;
+    --color-primary-600: #000;
+    --color-secondary-100: #36c;
+    --color-gray: #707070;
+    --color-white: #000;
+    --white: #000;
+    --color-black: #ffff;
+  }
+}

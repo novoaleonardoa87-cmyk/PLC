@@ -1,0 +1,24 @@
+global-styling:
+  version: 1.10.5
+  js:
+    https://www.gstatic.com/charts/loader.js: { type: external, defer: true, async: true }
+    https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js: { type: external }
+    //translate.google.com/translate_a/element.js?cb=googleTranslateElementInit: { type: external }
+    dist/js/main.bundle.js: {}
+  css:
+    component:
+      dist/css/main.css: {}
+      https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css: { type: external }
+  dependencies:
+    - core/jquery
+    - core/drupal
+    
+bootstrap_cdn:
+  js:
+    //cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js: {}
+    //stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js: {}
+  css:
+    component:
+      //stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css: {}
+  dependencies:
+    - core/jquery

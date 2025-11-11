@@ -1,0 +1,15 @@
+//
+// Element Textarea
+//
+
+%textarea {
+  @extend %control;
+}
+
+textarea {
+  @extend %textarea;
+  &.js-text-full{
+    min-height: 5rem;
+  }
+
+}

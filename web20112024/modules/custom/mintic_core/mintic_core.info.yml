@@ -1,0 +1,5 @@
+name: 'Min TIc.'
+type: module
+description: 'core.'
+core_version_requirement: ^9
+package: 'Custom'

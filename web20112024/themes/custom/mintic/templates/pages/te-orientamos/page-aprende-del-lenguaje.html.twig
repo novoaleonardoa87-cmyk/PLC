@@ -1,0 +1,64 @@
+<div class="mx-8 c-tabs">
+    <div class="mx-8">
+        <div class="c-tabs__nav relative">
+            <img class="" src="/themes/custom/mintic/front-src/img/icon-tabs.png" />
+            <a tab="1" class="active">Introducción</a>
+            <a tab="2">Definición y características</a>
+            <a tab="3">Componente conceptual</a>
+            <a tab="4">Componente técnico</a>
+        </div>
+        <h1 class="text-2xl md:text-xl text-primary-200 font-semibold border-l-4 border-secondary-100 pl-2 md:my-5 leading-none md:ml-14 mx-auto w-10/12 md:w-auto mt-5 mb-0">Aprende del Lenguaje</h1>
+    </div>
+
+    <div class="c-tabs__content md:border-t-8 border-secondary-100 py-8 md:px-40 px-6">
+
+        <div class="c-tabs__content--item active mt-8" tabindex="1">
+            <h2 class="text-lg text-secondary-100 font-semibold mb-5 border-l-4 border-secondary-100 pl-2 leading-none">Introducción</h2>
+            <p class="font-bold">
+                El intercambio de información entre organizaciones requiere de acuerdos entre éstas para definir las estructuras a partir de las cuales se intercambiarán los datos requeridos. Este proceso se hace dispendioso si es necesario llegar a acuerdos entre las diferentes organizaciones, cada una en procesos independientes. Para facilitar la definición de estas estructuras se definió el Lenguaje común de intercambio de información el cual brinda un significado y una estructura unificada sobre los datos, facilitando el entendimiento del negocio y el intercambio de información de la organización, facilitando su gestión y su relación con el ciudadano. Así mismo puede ser utilizado por las entidades para obtener la información de los ciudadanos, a través de formularios, o para entregar información estructurada.
+            </p>
+        </div>
+
+        <div class="c-tabs__content--item mt-8" tabindex="2">
+            <div class="md:flex md:justify-between">
+                <div>
+                    <h2 class="text-lg text-secondary-100 font-semibold mb-5 border-l-4 border-secondary-100 pl-2 leading-none">Definición</h2>
+                    <p class="font-bold">
+                        Es el estándar definido por el Estado Colombiano para intercambiar información entre organizaciones, facilitando el entendimiento de los involucrados en los procesos de intercambio de información.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="text-lg text-secondary-100 font-semibold mb-5 border-l-4 border-secondary-100 pl-2 leading-none">Características</h2>
+                    <p class="font-bold">
+                        El lenguaje se caracteriza por abordar la información que se usa o intercambia desde un punto de vista conceptual, los cuales se explican a continuación.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+       <div class="c-tabs__content--item font-bold mt-8" tabindex="3">
+            <img src="/themes/custom/mintic/front-src/img/componente conceptual.png" />
+            <p class="my-4">
+               Este componente, dentro del proceso de intercambio de información, es de gran importancia debido a que permite unificar el significado y la estructura de los conceptos a intercambiar, evitando que un mismo concepto tenga diferentes interpretaciones. Para mantener la consistencia en las definiciones e interpretaciones de los conceptos , más adelante semántica, en el Lenguaje común de intercambio de información se definió el elemento de dato cómo la unidad básica de información. De esta manera, un elemento de dato identifica y representa un concepto a intercambiar, teniendo en cuenta sus relaciones, validaciones y estructura. Los elementos de dato pueden ser de dos tipos, según la estructura de información, simples y compuestos. Cuando un elemento de dato no necesita de otros conceptos para su definición, el elemento de dato es simple. Cuando el elemento de dato sí necesita de otros elementos de dato, el elemento de dato es compuesto. Para organizar los elementos de dato, el Lenguaje común de intercambio de información cuenta con una arquitectura de datos (Ver Ilustración 1), basada en capas. Cada una de las capas incluye los elementos de dato que tienen el ámbito de aplicación de la capa.
+            </p>
+            <ul class="list-disc mb-4">
+                <li>Uso Común: conceptos que tienen la misma interpretación o significado, independiente de la localización geográfica o proceso de intercambio de información en el que se utilice.</li>
+                <li>Uso Local: conceptos que tienen la misma interpretación o significado, independiente de la entidad, trámite, servicio o proceso de intercambio de información en el que se utilice, a nivel nacional.</li>
+                <li>Uso Sectorial: conceptos que tienen una interpretación particular, o son de uso especifico, en un sector.</li>
+                <li>Uso Servicios de la Plataforma de Interoperabilidad - PDI:conceptos que son de uso específico de la Plataforma de Interoperabilidad.</li>
+                <li>Uso Internacional: Concepto que tiene elementos de dato que hace parte ó se encuentran definidos en estándaresinternacionales y que cubren las necesidades del Lenguaje común de intercambio de información.</li>
+            </ul>
+            <img src="/themes/custom/mintic/front-src/img/componente conceptual2.png" />
+        </div>
+
+        <div class="c-tabs__content--item mt-8" tabindex="4">
+            <div class="md:flex md:justify-center md:items-center ">
+                <img class="md:h-52 md:mr-10 w-9/12 md:w-auto mx-auto mb-2" src="/themes/custom/mintic/front-src/img/componente tecnico.png" />
+                <p class="font-bold">
+                    El intercambio de información entre organizaciones puede realizarse a través de diferentes implementaciones técnicas de servicios de interoperabilidad. El componente técnico primario que maneja el estándar, se basa en servicios web (web services), por lo tanto, la implementación de los elementos de dato se encuentran en el lenguaje XML schema , versión 1.0, el cual permite plasmar la estructura y restricciones del elemento de dato, de acuerdo con su semántica. Lo que no implica que se puedan utilizar tecnologías diferentes para desarrollar los elementos de dato.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>

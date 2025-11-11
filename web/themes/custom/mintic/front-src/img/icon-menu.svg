@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="43" height="43" viewBox="0 0 43 43">
+  <defs>
+    <filter id="Ellipse_36" x="0" y="0" width="43" height="43" filterUnits="userSpaceOnUse">
+      <feOffset dy="1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feFlood flood-opacity="0.569"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Component_22_1" data-name="Component 22 – 1" transform="translate(4.5 3.5)">
+    <g transform="matrix(1, 0, 0, 1, -4.5, -3.5)" filter="url(#Ellipse_36)">
+      <circle id="Ellipse_36-2" data-name="Ellipse 36" cx="17" cy="17" r="17" transform="translate(4.5 3.5)" fill="#004884"/>
+    </g>
+    <path id="menu_icon" data-name="menu icon" d="M1,18a1,1,0,0,1-1-1v-.572a1,1,0,0,1,1-1H20a1,1,0,0,1,1,1V17a1,1,0,0,1-1,1Zm0-7.715a1,1,0,0,1-1-1V8.715a1,1,0,0,1,1-1H20a1,1,0,0,1,1,1v.572a1,1,0,0,1-1,1ZM1,2.571a1,1,0,0,1-1-1V1A1,1,0,0,1,1,0H20a1,1,0,0,1,1,1v.572a1,1,0,0,1-1,1Z" transform="translate(7 8)" fill="#fff"/>
+  </g>
+</svg>

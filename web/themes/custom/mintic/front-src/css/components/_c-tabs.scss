@@ -1,0 +1,82 @@
+.c-tabs{
+    &__nav {
+        @media screen and (max-width: 768px) {
+            flex-direction: column;
+        }
+
+        display: flex;
+        align-items: center;
+        img{
+            width: 2rem;
+            margin-right: 0.5rem;
+            @media screen and (max-width: 768px) {
+                position: absolute;
+                left: -2.8rem;
+                top: 0;
+                width: 2.5rem;
+            }
+        }
+        a{
+            font-weight: 300;
+            font-size: 0.8rem;
+            padding: 0.6rem 1rem;
+            position: relative;
+            cursor: pointer;
+            border-right: solid 0.5px #a9c3e3;
+            color: var(--color-black) !important;
+            @media screen and (max-width: 768px) {
+                width: 100%;
+                border: none;
+            }
+            
+            &::after{
+                content: "";
+                width: 80%;
+                height: 4px;
+                /* background: #f42f62; */
+                background: #36c;
+                position: absolute;
+                bottom: -2px;
+                left: 10%;
+                border-radius: 2rem;
+                border: none;
+                box-shadow: none;
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+                    left: 0;
+                    bottom: 0;
+                }
+            }
+            &.active{
+                background: #36c;
+                text-decoration: none;
+                box-sizing: unset;
+                margin-right: 1rem;
+                color: white !important;
+                border-radius: 3px;
+                &::after{
+                    display: none;
+                }
+                &:hover{
+                    color: white;
+                }
+                @media screen and (max-width: 768px) {
+                    width: 100%;
+                    margin: 0;
+                    text-align: center;
+                    border-radius: 2rem;
+                    padding: 0.6rem 0;
+                }
+            }
+        }
+    }
+    
+    &__content {
+        &--item {
+            display: none;
+            &.active{
+                display: block;
+            }
+        }
+    }
+}

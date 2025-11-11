@@ -1,0 +1,9 @@
+
+<div class="c-corrousel">
+    {% for item in data %}
+        <div>
+            <img class="md:hidden" src="{{item.image_sm}}"/>
+            <img class="hidden md:block" src="{{item.image_lg}}"/>
+        </div>
+    {% endfor %}
+</div>

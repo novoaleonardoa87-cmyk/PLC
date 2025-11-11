@@ -1,0 +1,30 @@
+//
+// Element Control
+//
+
+%control {
+  border: none;
+  border-bottom: solid 2px #BEC2CE;
+  border-radius: 0;
+  background: transparent;
+  width: 100%;
+  height: 3rem;
+
+  &.error{
+    border-bottom: solid 2px red !important;
+  }
+}
+
+.form-control {
+  @extend %control;
+}
+
+.js-form-type-radio{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0;
+  label{
+    margin: 0;
+  }
+}

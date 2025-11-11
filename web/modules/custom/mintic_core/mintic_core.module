@@ -1,0 +1,233 @@
+<?php
+
+/**
+ * @file
+ * Contains mintic_core.module.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\Component\Render\FormattableMarkup;
+
+/**
+ * Implements hook_theme().
+ */
+function mintic_core_theme() {
+  $theme_handler = \Drupal::service('theme_handler');
+  $path_theme = $theme_handler->getTheme('mintic')->getPath();
+
+  return [
+    
+    //Blocks
+    'block_header' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'template' => 'templates/layouts/l-header',
+      'path' => $path_theme,
+    ],
+    'block_slider' => [
+      'variables' => [
+        'data' => [],
+      ],
+      'template' => 'templates/layouts/l-slider',
+      'path' => $path_theme,
+    ],
+    'footer_block' => [
+      'variables' => [
+        'data' => [],
+      ],
+      'template' => 'templates/layouts/l-footer',
+      'path' => $path_theme,
+    ],
+    'block_accesibility' => [
+      'variables' => [
+        'data' => [],
+      ],
+      'template' => 'templates/layouts/b-accesibility',
+      'path' => $path_theme,
+    ],
+    
+
+    //pages
+    'home' => [
+      'variables' => [
+        'slider' => [],
+        'news' => [],
+        'events' => [],
+        'galleries' => []
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/page-home'
+    ],
+    'questions' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/page-questions'
+    ],
+    'register' => [
+      'variables' => [
+        'form' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/account/page-register'
+    ],
+    'login' => [
+      'variables' => [
+        'form' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/account/page-login'
+    ],
+    'contact' => [
+      'variables' => [
+        'form' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/page-contact'
+    ],
+    'events' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/events/page-events'
+    ],
+    'event' => [
+      'variables' => [
+        'node' => NULL,
+        'recomended' => [],
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/events/page-event'
+    ],
+    'news' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/news/page-news'
+    ],
+    'new' => [
+      'variables' => [
+        'node' => NULL,
+        'recomended' => [],
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/news/page-new'
+    ],
+    'gallery' => [
+      'variables' => [
+        'node' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/galleries/page-gallery'
+    ],
+    'galleries' => [
+      'variables' => [
+        'galleries' => [],
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/galleries/page-galleries'
+    ],
+
+    'aprende_del_lenguaje' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/te-orientamos/page-aprende-del-lenguaje'
+    ],
+    'quienes_somos' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/te-orientamos/page-quienes-somos'
+    ],
+    'objetivos_beneficios' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/te-orientamos/page-objetivos-y-beneficios'
+    ],
+    'documentos_manuales' => [
+      'variables' => [
+        'documents' => [],
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/te-orientamos/page-documentos-manuales'
+    ],
+    'marco_interoperabilidad' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/page-marco-interoperabilidad'
+    ],
+    'directorio_servicios' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/utiliza-el-lenguaje/page-directorio-de-servicios'
+    ],
+    'diccionario_elementos' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/utiliza-el-lenguaje/page-diccionario-de-elementos'
+    ],
+    'estandares_internacionales' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/utiliza-el-lenguaje/page-estandares-internacionales'
+    ],
+    'descarga_esquemas' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/utiliza-el-lenguaje/page-descarga-esquemas'
+    ],
+    'solicitud_servicio' => [
+      'variables' => [
+        'form' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/utiliza-el-lenguaje/page-solicitud-servicio'
+    ],
+    'dia_lenguaje' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/page-dia-dia-lenguaje'
+    ],
+    'forum' => [
+      'variables' => [
+        'content' => NULL,
+      ],
+      'path' => $path_theme,
+      'template' => 'templates/pages/page-forum'
+    ],
+  ];
+}
+
+/**
+ * Print var in watchdog.
+ *
+ * @param string $channel
+ *   Channel.
+ * @param string $variable
+ *   Variable.
+ */
+function _print_var_in_watchdog($channel, $variable) {
+  $variable_text = print_r($variable, TRUE);
+  \Drupal::logger($channel)->info(new FormattableMarkup('<pre>@variable</pre>', ['@variable' => $variable_text]));
+}
